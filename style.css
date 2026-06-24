@@ -1,0 +1,279 @@
+/* General */
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+* {
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "roboto", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    justify-content: space-between;
+    overflow-x: hidden;
+
+}
+
+nav, hero {
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 56px;
+    padding: 0 32px;
+    color: #171a20;
+}
+
+.nav-items {
+    padding: 5px 15px;
+    cursor: pointer;
+
+    display: flex;
+    gap: 8px;
+
+}
+
+.nav-items a {
+    text-decoration: none;
+    color: #171a20;
+
+
+}
+
+h1 {
+    font-size: 45px;
+    font-weight: 800;
+}
+
+p {
+    font-size: 34px;
+    font-weight: 600px;
+    padding: 6px 24px 16px 24px;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 48px;
+    height: 60px;
+    z-index: 100;
+    background: #fff;
+    border-bottom: 1px solid #d0d1d2
+    
+}
+
+button{
+    border-radius: 4px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    width: 264px;
+    height: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 7px 27px;
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.primary {
+    background: #3e6ae1;
+    color: white;
+}
+
+.secondary {
+    background: #fff;
+    color: black;
+}
+
+/* Nav */
+img {
+    width: 25px;
+    height: 25px;
+}
+
+#logo {
+    width: 125px;
+}
+
+/* Hero */
+
+main {
+    height: 800px;
+}
+
+#hero {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 20vh;
+    background: url(./assets/resources/hero-tesla.avif) center no-repeat;
+    background-size: cover;
+    height: 100%;
+}
+
+#hero div {
+    margin-top: 24px; 
+}
+
+#hero h1 {
+    color: white;
+}
+
+#hero h3, #hero p {
+    color: white;
+    margin: 0;
+}
+
+h3 {font-size: 48px;}
+
+p {
+    font-size: 20px;
+    font-weight: 600px;
+    padding: 6px 24px 6px 24px;
+}
+
+/* Carousel */
+
+#carousel {
+    justify-content: center;
+    margin-top: 48px;
+    display: flex;
+    gap: 20px;
+    width: fit-content;
+    overflow-x: scroll;
+
+
+
+}
+
+.card {
+    width: 1024px;
+    height: 540px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+
+    border-radius: 16px;
+    padding: 65px;
+    color: white
+}
+
+.card-1 {
+    background: url("assets/resources/model3.avif") center center no-repeat;
+    background-size: cover;
+}
+
+.card-2 {
+    background: url(./assets/resources/modelY.avif) center center no-repeat;
+    background-size: cover;
+}
+
+.card-3 {
+    background: url(./assets/resources/modelX.avif) center center no-repeat;
+    background-size: cover;
+}
+
+.card-4 {
+    background: url(./assets/resources/cybertruck.avif) center center no-repeat;
+    background-size: cover;
+}
+
+.card-5 {
+    background: url(./assets/resources/modelS.avif) center center no-repeat;
+    background-size: cover;
+}
+/*--------------------------------------------------*/
+button {
+   border-radius: 4px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: none;
+    width: 210px;
+    height: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 7px 27px;
+    margin-right: 15px;
+    cursor: pointer;
+    gap: 12px 24px;
+}
+
+.tesla-footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #fff;
+  padding: 20px 0;
+  z-index: 90;
+  border-top: 1px solid #e2e3;
+}
+
+.tesla-footer ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0 24px;
+}
+
+.tesla-footer li {
+  font-size: 12px;
+  font-weight: 500;
+  color: #5c5e62;
+  white-space: nowrap;
+}
+
+.tesla-footer li:first-child {
+  font-weight: 700;
+  color: #171a20;
+}
+
+.tesla-footer a {
+  text-decoration: none;
+  color: #5c5e62;
+  transition: color 0.3s ease;
+}
+
+.tesla-footer a:hover {
+  color: #171a20;
+}
+
+/* Mobile: stack links */
+@media (max-width: 768px) {
+  .tesla-footer {
+    padding: 16px 0;
+    position: relative;
+  }
+  
+  .tesla-footer ul {
+    gap: 8px 16px;
+  }
+  
+  .tesla-footer li {
+    font-size: 11px;
+  }
+}
+
+.buttons {
+    display: flex;
+}
+
+
+
